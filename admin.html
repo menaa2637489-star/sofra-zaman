@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>لوحة الحجوزات | سفرة زمان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="bar">
+  <h1><span class="mark">&#10070;</span> سفرة زمان <small>لوحة الحجوزات</small></h1>
+  <div class="tools">
+    <a class="btn ghost" href="/" target="_blank" rel="noopener">الموقع</a>
+    <a class="btn ghost" id="csv" href="#">تصدير CSV</a>
+    <button class="btn ghost" id="logout" hidden>خروج</button>
+  </div>
+</header>
+
+<main>
+  <section id="login" class="card">
+    <h2>ادخلي مفتاح الإدارة</h2>
+    <p class="hint">المفتاح الافتراضي موجود في <code>server.js</code> في المتغير <code>ADMIN_KEY</code>، وغيّريه قبل النشر.</p>
+    <form id="loginForm" autocomplete="off">
+      <input id="keyInput" type="password" placeholder="مفتاح الإدارة" autocomplete="current-password" required>
+      <button class="btn" type="submit">دخول</button>
+    </form>
+    <p class="msg err" id="loginMsg"></p>
+  </section>
+
+  <section id="panel" hidden>
+    <div class="counts" id="counts"></div>
+    <div class="tablewrap">
+      <table id="table">
+        <thead>
+          <tr>
+            <th>التاريخ والوقت</th><th>الاسم</th><th>الموبايل</th><th>يوم الحجز</th><th>عدد</th><th>ملاحظات</th><th>الحالة</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="empty" id="empty" hidden>مفيش حجوزات لسه.</p>
+    <p class="msg" id="panelMsg"></p>
+  </section>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>

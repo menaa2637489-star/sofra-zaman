@@ -1,0 +1,13 @@
+{
+  "name": "sofra-zaman",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sofra Zaman restaurant website - front end + Node.js back end",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

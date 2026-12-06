@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-title-en="Book a table | Sofra Zaman" data-title-ar="احجزي طاولة | سفرة زمان">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a table | Sofra Zaman</title>
+<meta name="description" content="Reserve a table at Sofra Zaman and get a WhatsApp confirmation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"solid"" id="nav">
+  <a class="logo" href="/"><span class="mark">&#10070;</span> <span data-en="Sofra Zaman" data-ar="سفرة زمان">Sofra Zaman</span></a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="links">
+    <a href="/" data-en="Home" data-ar="الرئيسية">Home</a>
+    <a href="/menu.html" data-en="Menu" data-ar="المنيو">Menu</a>
+    <a href="/about.html" data-en="About" data-ar="عنّا">About</a>
+    <a href="/gallery.html" data-en="Gallery" data-ar="الأجواء">Gallery</a>
+    <a href="/booking.html" class="active" data-en="Book" data-ar="احجز">Book</a>
+    <a href="/contact.html" data-en="Contact" data-ar="تواصل">Contact</a>
+    <button class="lang" id="lang">عربي</button>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <p class="eyebrow" data-en="Book" data-ar="احجز">Book</p>
+  <h1 data-en="Reserve a table" data-ar="احجزي طاولتك">Reserve a table</h1>
+  <p class="lead" data-en="Tell us when you are coming and we will confirm by WhatsApp within the hour." data-ar="قوليلنا هتيجي إمتى وهنأكد معاك على واتساب في خلال ساعة.">Tell us when you are coming and we will confirm by WhatsApp within the hour.</p>
+  <p class="crumb"><a href="/" data-en="Home" data-ar="الرئيسية">Home</a> / <span data-en="Book" data-ar="احجز">Book</span></p>
+</section>
+
+<section class="sec">
+  <div class="reserve">
+    <div>
+      <h2 data-en="How booking works" data-ar="الحجز بيمشي إزاي">How booking works</h2>
+      <ul class="ticks">
+        <li data-en="Send the form and it is saved on our system instantly." data-ar="ابعتي الفورم وبيتحفظ عندنا على السيستم على طول.">Send the form and it is saved on our system instantly.</li>
+        <li data-en="We call or message you on WhatsApp to confirm." data-ar="بنكلمك أو بنبعتلك على واتساب للتأكيد.">We call or message you on WhatsApp to confirm.</li>
+        <li data-en="Tables are held for 15 minutes after the booked time." data-ar="الطاولة بتتحفظ ربع ساعة بعد ميعاد الحجز.">Tables are held for 15 minutes after the booked time.</li>
+      </ul>
+      <div class="info">
+        <p><b data-en="Hours" data-ar="المواعيد">Hours</b><br><span data-en="Daily 12:00 PM - 12:00 AM" data-ar="يوميًا ١٢ ظهرًا - ١٢ منتصف الليل">Daily 12:00 PM - 12:00 AM</span></p>
+        <p><b data-en="Address" data-ar="العنوان">Address</b><br><span data-en="26 July St, Zamalek, Cairo" data-ar="٢٦ يوليو، الزمالك، القاهرة">26 July St, Zamalek, Cairo</span></p>
+        <p><b data-en="Phone" data-ar="تليفون">Phone</b><br><a href="tel:+201063025005" dir="ltr">+20 106 302 5005</a></p>
+        <p><b data-en="WhatsApp" data-ar="واتساب">WhatsApp</b><br><a href="https://wa.me/201063025005" target="_blank" rel="noopener" dir="ltr">+20 106 302 5005</a></p>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <label><span data-en="Full name" data-ar="الاسم">Full name</span><input name="name" required></label>
+      <label><span data-en="Phone" data-ar="الموبايل">Phone</span><input name="phone" type="tel" required></label>
+      <div class="row">
+        <label><span data-en="Date" data-ar="التاريخ">Date</span><input name="date" type="date" required></label>
+        <label><span data-en="Guests" data-ar="عدد الأشخاص">Guests</span>
+          <select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+      </div>
+      <label><span data-en="Note (optional)" data-ar="ملاحظات (اختياري)">Note (optional)</span><textarea name="note" rows="2" maxlength="400"></textarea></label>
+      <button class="btn" type="submit" data-en="Request booking" data-ar="اطلب الحجز">Request booking</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-logo"><span class="mark">&#10070;</span> <span data-en="Sofra Zaman" data-ar="سفرة زمان">Sofra Zaman</span></p>
+      <p data-en="Egyptian home cooking, slow-cooked the way our grandmother did it. Zamalek, Cairo." data-ar="أكل بيتي مصري متسبّك على نار هادية زي ما جدتي كانت بتعمل. الزمالك، القاهرة.">Egyptian home cooking, slow-cooked the way our grandmother did it. Zamalek, Cairo.</p>
+    </div>
+    <div>
+      <h4 data-en="Pages" data-ar="الصفحات">Pages</h4>
+      <a href="/" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="/menu.html" data-en="Menu" data-ar="المنيو">Menu</a>
+      <a href="/about.html" data-en="About" data-ar="عنّا">About</a>
+      <a href="/gallery.html" data-en="Gallery" data-ar="الأجواء">Gallery</a>
+      <a href="/booking.html" data-en="Book a table" data-ar="احجز طاولة">Book a table</a>
+    </div>
+    <div>
+      <h4 data-en="Contact" data-ar="تواصل">Contact</h4>
+      <p><a href="tel:+201063025005" dir="ltr">+20 106 302 5005</a></p>
+      <p><a href="https://wa.me/201063025005" target="_blank" rel="noopener" data-en="WhatsApp" data-ar="واتساب">WhatsApp</a></p>
+      <p data-en="26 July St, Zamalek, Cairo" data-ar="٢٦ يوليو، الزمالك، القاهرة">26 July St, Zamalek, Cairo</p>
+    </div>
+    <div>
+      <h4 data-en="Hours" data-ar="المواعيد">Hours</h4>
+      <p data-en="Daily 12:00 PM - 12:00 AM" data-ar="يوميًا ١٢ ظهرًا - ١٢ منتصف الليل">Daily 12:00 PM - 12:00 AM</p>
+      <p data-en="Kitchen closes 11:30 PM" data-ar="المطبخ بيقفل ١١:٣٠ بالليل">Kitchen closes 11:30 PM</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>&copy; 2026 <span data-en="Sofra Zaman. Demo website for portfolio purposes." data-ar="سفرة زمان. موقع تجريبي لأغراض البورتفوليو.">Sofra Zaman. Demo website for portfolio purposes.</span></p>
+    <a href="/admin.html" data-en="Admin panel" data-ar="لوحة الإدارة">Admin panel</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>

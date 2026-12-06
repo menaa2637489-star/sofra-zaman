@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-title-en="Menu | Sofra Zaman" data-title-ar="المنيو | سفرة زمان">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Sofra Zaman</title>
+<meta name="description" content="The full Sofra Zaman menu: starters, mains and desserts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"solid"" id="nav">
+  <a class="logo" href="/"><span class="mark">&#10070;</span> <span data-en="Sofra Zaman" data-ar="سفرة زمان">Sofra Zaman</span></a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="links">
+    <a href="/" data-en="Home" data-ar="الرئيسية">Home</a>
+    <a href="/menu.html" class="active" data-en="Menu" data-ar="المنيو">Menu</a>
+    <a href="/about.html" data-en="About" data-ar="عنّا">About</a>
+    <a href="/gallery.html" data-en="Gallery" data-ar="الأجواء">Gallery</a>
+    <a href="/booking.html" data-en="Book" data-ar="احجز">Book</a>
+    <a href="/contact.html" data-en="Contact" data-ar="تواصل">Contact</a>
+    <button class="lang" id="lang">عربي</button>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <p class="eyebrow" data-en="Menu" data-ar="المنيو">Menu</p>
+  <h1 data-en="Our menu" data-ar="المنيو">Our menu</h1>
+  <p class="lead" data-en="Everything is cooked to order. Prices in Egyptian pounds." data-ar="كل حاجة بتتعمل على الطلب. الأسعار بالجنيه المصري.">Everything is cooked to order. Prices in Egyptian pounds.</p>
+  <p class="crumb"><a href="/" data-en="Home" data-ar="الرئيسية">Home</a> / <span data-en="Menu" data-ar="المنيو">Menu</span></p>
+</section>
+
+<section class="sec alt">
+  <div class="tabs" id="tabs"></div>
+  <div class="menu-grid wide" id="menuGrid"></div>
+  <p class="menu-note" data-en="Menu and prices are served from the back end (data/menu.json), so a change there updates the site." data-ar="المنيو والأسعار بتيجي من السيرفر (data/menu.json)، فأي تعديل هناك بيظهر في الموقع.">Menu and prices are served from the back end (data/menu.json), so a change there updates the site.</p>
+</section>
+
+<section class="cta-band">
+  <h2 data-en="Found something you like?" data-ar="عجبك حاجة؟">Found something you like?</h2>
+  <p data-en="Book a table and we will have it ready." data-ar="احجزي طاولة وإحنا نجهزها.">Book a table and we will have it ready.</p>
+  <a class="btn" href="/booking.html" data-en="Book a table" data-ar="احجز طاولة">Book a table</a>
+</section>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <p class="foot-logo"><span class="mark">&#10070;</span> <span data-en="Sofra Zaman" data-ar="سفرة زمان">Sofra Zaman</span></p>
+      <p data-en="Egyptian home cooking, slow-cooked the way our grandmother did it. Zamalek, Cairo." data-ar="أكل بيتي مصري متسبّك على نار هادية زي ما جدتي كانت بتعمل. الزمالك، القاهرة.">Egyptian home cooking, slow-cooked the way our grandmother did it. Zamalek, Cairo.</p>
+    </div>
+    <div>
+      <h4 data-en="Pages" data-ar="الصفحات">Pages</h4>
+      <a href="/" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="/menu.html" data-en="Menu" data-ar="المنيو">Menu</a>
+      <a href="/about.html" data-en="About" data-ar="عنّا">About</a>
+      <a href="/gallery.html" data-en="Gallery" data-ar="الأجواء">Gallery</a>
+      <a href="/booking.html" data-en="Book a table" data-ar="احجز طاولة">Book a table</a>
+    </div>
+    <div>
+      <h4 data-en="Contact" data-ar="تواصل">Contact</h4>
+      <p><a href="tel:+201063025005" dir="ltr">+20 106 302 5005</a></p>
+      <p><a href="https://wa.me/201063025005" target="_blank" rel="noopener" data-en="WhatsApp" data-ar="واتساب">WhatsApp</a></p>
+      <p data-en="26 July St, Zamalek, Cairo" data-ar="٢٦ يوليو، الزمالك، القاهرة">26 July St, Zamalek, Cairo</p>
+    </div>
+    <div>
+      <h4 data-en="Hours" data-ar="المواعيد">Hours</h4>
+      <p data-en="Daily 12:00 PM - 12:00 AM" data-ar="يوميًا ١٢ ظهرًا - ١٢ منتصف الليل">Daily 12:00 PM - 12:00 AM</p>
+      <p data-en="Kitchen closes 11:30 PM" data-ar="المطبخ بيقفل ١١:٣٠ بالليل">Kitchen closes 11:30 PM</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>&copy; 2026 <span data-en="Sofra Zaman. Demo website for portfolio purposes." data-ar="سفرة زمان. موقع تجريبي لأغراض البورتفوليو.">Sofra Zaman. Demo website for portfolio purposes.</span></p>
+    <a href="/admin.html" data-en="Admin panel" data-ar="لوحة الإدارة">Admin panel</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+{
+  "currency": {
+    "en": "EGP",
+    "ar": "ج.م"
+  },
+  "categories": [
+    {
+      "id": "starters",
+      "en": "Starters",
+      "ar": "المقبلات",
+      "items": [
+        {
+          "en": "Baba Ghanoush",
+          "ar": "بابا غنوج",
+          "descEn": "Smoky grilled aubergine, tahini, pomegranate",
+          "descAr": "باذنجان مشوي بالطحينة ورمان",
+          "price": 75,
+          "featured": true
+        },
+        {
+          "en": "Fattoush",
+          "ar": "فتوش",
+          "descEn": "Crisp greens, sumac, toasted pita",
+          "descAr": "خضار مقرمشة وسماق وعيش محمّص",
+          "price": 70
+        },
+        {
+          "en": "Stuffed Vine Leaves",
+          "ar": "ورق عنب",
+          "descEn": "Rice and herbs, slow-cooked",
+          "descAr": "أرز بالأعشاب متسبّك على نار هادية",
+          "price": 95
+        },
+        {
+          "en": "Lentil Soup",
+          "ar": "شوربة عدس",
+          "descEn": "Cumin, lemon, fried onion",
+          "descAr": "كمون وليمون وبصل محمّر",
+          "price": 55
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "en": "Mains",
+      "ar": "الأطباق الرئيسية",
+      "items": [
+        {
+          "en": "Kofta Platter",
+          "ar": "طبق كفتة",
+          "descEn": "Grilled beef kofta, rice, grilled tomato",
+          "descAr": "كفتة مشوية مع أرز وطماطم مشوية",
+          "price": 210
+        },
+        {
+          "en": "Molokhia with Chicken",
+          "ar": "ملوخية بالفراخ",
+          "descEn": "Garlic ta'liya, rice, fresh bread",
+          "descAr": "بتقلية الثوم مع أرز وعيش طازج",
+          "price": 185,
+          "featured": true
+        },
+        {
+          "en": "Lamb Fattah",
+          "ar": "فتّة ضاني",
+          "descEn": "Rice, crisp bread, tomato and garlic sauce",
+          "descAr": "أرز وعيش مقرمش وصلصة طماطم وثوم",
+          "price": 320,
+          "featured": true
+        },
+        {
+          "en": "Koshary Sofra",
+          "ar": "كشري سفرة",
+          "descEn": "Our house recipe, spicy or mild",
+          "descAr": "وصفتنا الخاصة، حار أو عادي",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "en": "Desserts",
+      "ar": "الحلويات",
+      "items": [
+        {
+          "en": "Om Ali",
+          "ar": "أم علي",
+          "descEn": "Warm puff pastry, milk, nuts",
+          "descAr": "عجين مورّق بالحليب والمكسرات",
+          "price": 85,
+          "featured": true
+        },
+        {
+          "en": "Basbousa",
+          "ar": "بسبوسة",
+          "descEn": "Semolina cake with orange syrup",
+          "descAr": "سميد بشربات البرتقال",
+          "price": 65
+        },
+        {
+          "en": "Rice Pudding",
+          "ar": "رز بلبن",
+          "descEn": "Vanilla, cinnamon, clay pot",
+          "descAr": "فانيليا وقرفة في طاجن فخار",
+          "price": 60
+        },
+        {
+          "en": "Mint Tea",
+          "ar": "شاي بالنعناع",
+          "descEn": "Fresh mint, pot for two",
+          "descAr": "نعناع طازج، براد لشخصين",
+          "price": 40
+        }
+      ]
+    }
+  ]
+}
